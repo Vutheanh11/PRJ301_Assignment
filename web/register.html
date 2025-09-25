@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Register Page</title>
+</head>
+<body>
+    <h1>Register Page</h1>
+    <h1>Create New Account</h1>
+        <form action="DispatchServlet" method="POST">
+            Username*<input type="text" name="txtUsername" value="" />
+            Password* <input type="text" name="txtPassword" value="" />
+            Confirm* <input type="text" name="txtConfirm" value="" />
+            Full name* <input type="text" name="txtFullName" value="" />
+            <input type="reset" value="Reset">
+            <input type="submit" value="Register" name="btAction">
+        </form>
+</body>
+</html>

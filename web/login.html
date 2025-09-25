@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/login.css">
+</head>
+<body>
+        
+        <form action="DispatchServlet" method="POST">
+            <h1>Login</h1>
+            <input type="text" name="txtUsername" placeholder="Username" required><br/>
+            <input type="password" name="txtPassword" placeholder="Password" required><br/>
+            <input type="submit" value="Login" name="btAction">
+            <input type="reset" value="Reset">
+            <br/><a href="register.jsp">register</a>
+        </form>
+        
+</body>
+</html>
